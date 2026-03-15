@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Frase do Dia - Motivação</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+        h1, h2 { color: #333; }
+    </style>
+</head>
+<body>
+    <h1>Política de Privacidade – Frase do Dia – Motivação</h1>
+    <p><strong>Última atualização:</strong> [15 de março de 2026]</p>
+
+    <h2>1. Informações Coletadas</h2>
+    <p>O aplicativo não coleta dados pessoais diretamente. No entanto, utiliza o Google AdMob, que pode coletar informações para fins de publicidade, conforme a política do Google.</p>
+
+    <h2>2. Funcionamento do Aplicativo</h2>
+    <p>O app exibe frases motivacionais e permite compartilhamento manual pelo usuário. Nenhum dado é enviado a servidores próprios.</p>
+
+    <h2>3. Publicidade (AdMob)</h2>
+    <p>O app é gratuito e utiliza anúncios do Google AdMob. O Google pode usar cookies e identificadores para personalizar anúncios.</p>
+
+    <h2>4. Permissões Utilizadas</h2>
+    <p>O app não solicita permissões sensíveis.</p>
+
+    <h2>5. Serviços de Terceiros</h2>
+    <p>Somente o Google AdMob é utilizado.</p>
+
+    <h2>6. Segurança</h2>
+    <p>Adotamos boas práticas de desenvolvimento para manter o app seguro.</p>
+
+    <h2>7. Crianças e Adolescentes</h2>
+    <p>O app pode ser usado por todas as idades, mas exibe anúncios.</p>
+
+    <h2>8. Alterações</h2>
+    <p>Esta política pode ser atualizada ocasionalmente.</p>
+
+    <h2>9. Contato</h2>
+    <p>E-mail: [denisdafb.dev@gmail.com]</p>
+</body>
+</html>
